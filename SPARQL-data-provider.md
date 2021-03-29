@@ -1,0 +1,1 @@
+Work in progress, please see extensive JSDoc ([sparqlDataProvider.ts](https://github.com/ontodia-org/ontodia/blob/master/src/ontodia/data/sparql/sparqlDataProvider.ts) and [sparqlDataProviderSettings.ts](https://github.com/ontodia-org/ontodia/blob/master/src/ontodia/data/sparql/sparqlDataProviderSettings.ts)).
